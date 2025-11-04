@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+
+# User-specific data and models
+data/
+*.pkl
+
+# VS Code settings
+.vscode/
